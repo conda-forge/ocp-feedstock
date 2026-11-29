@@ -21,7 +21,7 @@ docker_image:
 fmt:
 - '12.1'
 occt:
-- 8.0.1
+- 8.0.2
 pin_run_as_build:
   python:
     min_pin: x.x
@@ -35,7 +35,7 @@ target_platform:
 tbb_devel:
 - '2023'
 vtk:
-- 9.7.0
+- 9.7.2
 zip_keys:
 - - c_compiler_version
   - cxx_compiler_version
