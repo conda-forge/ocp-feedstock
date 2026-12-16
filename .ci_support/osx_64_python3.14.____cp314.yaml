@@ -1,5 +1,3 @@
-MACOSX_DEPLOYMENT_TARGET:
-- '11.0'
 MACOSX_SDK_VERSION:
 - '11.0'
 c_compiler:
@@ -23,13 +21,13 @@ fmt:
 macos_machine:
 - x86_64-apple-darwin13.4.0
 occt:
-- 8.0.0
+- 8.0.1
 pin_run_as_build:
   python:
     min_pin: x.x
     max_pin: x.x
 pybind11_abi:
-- '11'
+- '12'
 python:
 - 3.14.* *_cp314
 target_platform:
@@ -37,7 +35,7 @@ target_platform:
 tbb_devel:
 - '2023'
 vtk:
-- 9.6.2
+- 9.7.0
 zip_keys:
 - - c_compiler_version
   - cxx_compiler_version
