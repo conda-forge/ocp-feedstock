@@ -44,6 +44,7 @@ requirements:
     - occt * all*
     - tbb-devel
     - fmt
+    - fast_float 8.1.0
   run:
     - python
     - {{ pin_compatible('occt', exact=True) }}
