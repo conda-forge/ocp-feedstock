@@ -16,9 +16,9 @@ source:
   - url: "https://github.com/CadQuery/OCP/releases/download/{{ version }}/OCP_src_stubs_Windows.zip"  # [win]
     sha256: af168f9e56234752649f75fc0aaa0497a2d684361f2295838e0bfa3f93702500  # [win]
   - url: "https://github.com/CadQuery/OCP/releases/download/{{ version }}/OCP_src_stubs_OSX.zip"  # [osx]
-    sha256: 9b811c378ab7360a004af45f7f254226ac724b7189f8eabafcd8ffafcf278f0e  # [osx]
+    sha256: 19731b9fe661381a84ed0560902ea8745d76ef1c552a6998d54bad300e11953f  # [osx]
   - url: "https://github.com/CadQuery/OCP/releases/download/{{ version }}/OCP_src_stubs_Linux.zip"  # [linux]
-    sha256: 19731b9fe661381a84ed0560902ea8745d76ef1c552a6998d54bad300e11953f  # [linux]
+    sha256: ac4fc69ca9621bcfa86e1e6d2200c4686e53bb977ab7cd859a6c07b93a737d6d  # [linux]
     folder: src
 
 build:
