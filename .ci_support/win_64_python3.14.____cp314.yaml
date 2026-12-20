@@ -28,5 +28,3 @@ target_platform:
 - win-64
 tbb_devel:
 - '2023'
-vtk:
-- 9.7.2
