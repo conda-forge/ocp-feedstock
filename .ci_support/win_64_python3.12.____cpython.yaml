@@ -15,7 +15,7 @@ cxx_compiler_version:
 fmt:
 - '12.1'
 occt:
-- 8.0.1
+- 8.0.2
 pin_run_as_build:
   python:
     min_pin: x.x
@@ -28,5 +28,3 @@ target_platform:
 - win-64
 tbb_devel:
 - '2023'
-vtk:
-- 9.7.0
