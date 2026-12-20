@@ -60,9 +60,12 @@ test:
 
 about:
   home: https://github.com/CadQuery/OCP/
-  license: Apache-2.0
+  license: Apache-2.0 AND LGPL-2.1
   license_family: Apache
-  license_file: {{ name }}-{{ version }}-LICENSE.txt
+  license_file: 
+    - {{ name }}-{{ version }}-LICENSE.txt
+    - LICENSE_LGPL_21.txt
+    - OCCT_LGPL_EXCEPTION.txt
   summary: 'Python wrapper for OCCT using auto-generated pybind11 bindings.'
   doc_url: https://github.com/CadQuery/OCP/blob/master/README.md
   dev_url: https://github.com/CadQuery/OCP/
