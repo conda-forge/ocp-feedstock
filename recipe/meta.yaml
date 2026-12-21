@@ -1,6 +1,6 @@
 {% set name = "ocp" %}
-{% set version = "8.0.1.2" %}
-{% set occt_ver = "8.0.1" %}
+{% set version = "8.0.2.0" %}
+{% set occt_ver = "8.0.2" %}
 
 package:
   name: {{ name }}
@@ -20,11 +20,11 @@ source:
 
   # binding sources
   - url: "https://github.com/CadQuery/OCP/releases/download/{{ version }}/OCP_src_stubs_Windows.zip"  # [win]
-    sha256: af168f9e56234752649f75fc0aaa0497a2d684361f2295838e0bfa3f93702500  # [win]
+    sha256: 6e92c07fa0951981ad5bb72102d1d0cc18f6727d42ab4bc02570a0ae0f02b202  # [win]
   - url: "https://github.com/CadQuery/OCP/releases/download/{{ version }}/OCP_src_stubs_OSX.zip"  # [osx]
-    sha256: 19731b9fe661381a84ed0560902ea8745d76ef1c552a6998d54bad300e11953f  # [osx]
+    sha256: 2047443c232800b9dc1a3c5c47e062df4f725bf298f86ba1f0ba4357575cce6e  # [osx]
   - url: "https://github.com/CadQuery/OCP/releases/download/{{ version }}/OCP_src_stubs_Linux.zip"  # [linux]
-    sha256: ac4fc69ca9621bcfa86e1e6d2200c4686e53bb977ab7cd859a6c07b93a737d6d  # [linux]
+    sha256: 70aa82f0872a1b121fb715188c63b222bed0d73e79243c5271023b3f9eb21b10  # [linux]
     folder: src
 
 build:
